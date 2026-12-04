@@ -1,7 +1,7 @@
 {
  "name": "IVANKA",
  "slug": "ivanka",
- "total": 17,
+ "total": 21,
  "groups": [
   [
    "interer",
@@ -22,6 +22,11 @@
    "bluda",
    "Блюда",
    7
+  ],
+  [
+   "plato",
+   "Плато морепродуктов",
+   4
   ]
  ]
 }
